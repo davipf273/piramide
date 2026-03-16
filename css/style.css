@@ -1,0 +1,30 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body{
+    background: linear-gradient(to left,rgb(119, 0, 255),rgb(145, 51, 233),rgb(164, 95, 253));
+    font-size: 1.4rem;
+    font-family: Tahoma;
+    text-align: center;
+    padding: 8px 0;
+    color: white;
+}
+
+label{
+    padding: 8px 0;
+}
+
+input,button{
+    background-color: black;
+    color: white;
+    font-size: 1.4rem;
+    font-family: Tahoma;
+    text-align: center;
+    border-radius: 8px;
+    padding: 4px 4px;
+
+}
+
